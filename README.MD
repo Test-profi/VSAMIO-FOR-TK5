@@ -19,3 +19,5 @@ SOURCES: (AS I DIDNT WRITE VSAMIO OR TK5)
 jaymoseley.com/hercules/vsam_io/vscobol.htm
 https://www.jaymoseley.com/hercules/vs_tutor/vstutor.htm
 https://www.prince-webdesign.nl/tk5
+
+TO CHECK WHICH VOLUMES YOU HAVE AVAILABLE USING M -> 3 -> D:
