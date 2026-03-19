@@ -21,3 +21,4 @@ https://www.jaymoseley.com/hercules/vs_tutor/vstutor.htm
 https://www.prince-webdesign.nl/tk5
 
 TO CHECK WHICH VOLUMES YOU HAVE AVAILABLE USING M -> 3 -> D:
+https://raw.githubusercontent.com/Test-profi/VSAMIO-FOR-TK5/refs/heads/main/SEE%20DASD.gif
